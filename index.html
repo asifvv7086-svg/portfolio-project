@@ -1,38 +1,382 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Modern Task Manager</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mohammed Asif VV | DevOps Engineer</title>
+
+    <meta name="description" content="Mohammed Asif VV - Aspiring DevOps Engineer and Cloud Computing enthusiast from Kozhikode, Kerala.">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
-  <main class="app-container">
-    <header>
-      <h1>Task Manager</h1>
-      <p id="task-counter">0 tasks remaining</p>
-    </header>
 
-    <form id="task-form" class="input-group">
-      <input 
-        type="text" 
-        id="task-input" 
-        placeholder="Add a new task..." 
-        autocomplete="off" 
-        required
-      >
-      <button type="submit">Add</button>
-    </form>
+<!-- NAVIGATION -->
+<header>
+    <nav class="navbar">
+        <a href="#home" class="logo">ASIF<span>.</span></a>
 
-    <div class="filters">
-      <button class="filter-btn active" data-filter="all">All</button>
-      <button class="filter-btn" data-filter="active">Active</button>
-      <button class="filter-btn" data-filter="completed">Completed</button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <p class="welcome">HELLO, WELCOME TO MY PORTFOLIO</p>
+
+        <h1>I'm <span>Mohammed Asif VV</span></h1>
+
+        <h2>Aspiring DevOps Engineer</h2>
+
+        <p>
+            Computer Science graduate passionate about DevOps,
+            Cloud Computing, Automation and modern infrastructure.
+            I enjoy building, deploying and monitoring applications
+            using modern technologies.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn primary">Explore Projects</a>
+            <a href="#contact" class="btn secondary">Contact Me</a>
+        </div>
+
+        <div class="hero-tech">
+            <span>AWS</span>
+            <span>Docker</span>
+            <span>Kubernetes</span>
+            <span>Jenkins</span>
+            <span>Terraform</span>
+        </div>
+
     </div>
 
-    <ul id="task-list" class="task-list"></ul>
-  </main>
+</section>
 
-  <script src="script.js"></script>
+<!-- ABOUT SECTION -->
+<section id="about" class="section">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-content">
+
+        <div class="about-text">
+            <h3>Who Am I?</h3>
+
+            <p>
+                I'm Mohammed Asif VV, a Computer Science graduate
+                with a strong interest in DevOps and Cloud Engineering.
+            </p>
+
+            <p>
+                Currently pursuing DevOps training at Zoople Technologies,
+                Kozhikode, where I'm developing practical knowledge
+                of cloud platforms, containerization, automation,
+                configuration management and monitoring tools.
+            </p>
+
+            <p>
+                My goal is to become a skilled DevOps Engineer and
+                contribute to building reliable, scalable and
+                automated infrastructure.
+            </p>
+        </div>
+
+        <div class="about-card">
+
+            <p><strong>Name:</strong> Mohammed Asif VV</p>
+            <p><strong>Degree:</strong> BSc Computer Science</p>
+            <p><strong>Graduation:</strong> 2023</p>
+            <p><strong>Training:</strong> DevOps</p>
+            <p><strong>Institute:</strong> Zoople Technologies</p>
+            <p><strong>Location:</strong> Kozhikode, Kerala, India</p>
+            <p><strong>Career Goal:</strong> DevOps Engineer</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SKILLS SECTION -->
+<section id="skills" class="section dark-section">
+
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h3>☁ Cloud Computing</h3>
+            <p>AWS</p>
+            <p>EC2, IAM, S3, VPC</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>🐳 Containers</h3>
+            <p>Docker</p>
+            <p>Kubernetes</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>⚙ CI/CD</h3>
+            <p>Jenkins</p>
+            <p>Git & GitHub</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>🏗 Infrastructure</h3>
+            <p>Terraform</p>
+            <p>Ansible</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>📊 Monitoring</h3>
+            <p>Prometheus</p>
+            <p>Grafana</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>💻 Operating Systems</h3>
+            <p>Linux</p>
+            <p>Ubuntu</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>🌐 Web Technologies</h3>
+            <p>HTML</p>
+            <p>CSS & JavaScript</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS SECTION -->
+<section id="projects" class="section">
+
+    <h2 class="section-title">Projects & Practical Labs</h2>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <span class="project-number">01</span>
+            <h3>Personal Portfolio Website</h3>
+
+            <p>
+                Developed a responsive personal portfolio website
+                and prepared it for deployment using Docker,
+                Nginx and AWS EC2.
+            </p>
+
+            <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Docker</span>
+                <span>AWS</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <span class="project-number">02</span>
+            <h3>AWS Cloud Infrastructure</h3>
+
+            <p>
+                Hands-on practice creating and managing
+                cloud infrastructure using AWS EC2,
+                security groups and Linux instances.
+            </p>
+
+            <div class="tags">
+                <span>AWS</span>
+                <span>EC2</span>
+                <span>Linux</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <span class="project-number">03</span>
+            <h3>Docker & Kubernetes</h3>
+
+            <p>
+                Practiced containerizing applications using Docker
+                and managing application deployments, pods
+                and services using Kubernetes.
+            </p>
+
+            <div class="tags">
+                <span>Docker</span>
+                <span>Kubernetes</span>
+                <span>YAML</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <span class="project-number">04</span>
+            <h3>Server Monitoring System</h3>
+
+            <p>
+                Configured Prometheus and Grafana for server
+                monitoring and infrastructure metric
+                visualization through dashboards.
+            </p>
+
+            <div class="tags">
+                <span>Prometheus</span>
+                <span>Grafana</span>
+                <span>AWS</span>
+                <span>Linux</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <span class="project-number">05</span>
+            <h3>Infrastructure Automation</h3>
+
+            <p>
+                Practiced infrastructure provisioning and
+                configuration management using Terraform
+                and Ansible.
+            </p>
+
+            <div class="tags">
+                <span>Terraform</span>
+                <span>Ansible</span>
+                <span>AWS</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <span class="project-number">06</span>
+            <h3>CI/CD Pipeline</h3>
+
+            <p>
+                Learning automated application build,
+                testing and deployment workflows using
+                Jenkins and GitHub.
+            </p>
+
+            <div class="tags">
+                <span>Jenkins</span>
+                <span>Git</span>
+                <span>GitHub</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION SECTION -->
+<section id="education" class="section dark-section">
+
+    <h2 class="section-title">Education & Training</h2>
+
+    <div class="education-container">
+
+        <div class="education-card">
+            <span>2023</span>
+            <h3>BSc Computer Science</h3>
+            <p>Bachelor of Science in Computer Science</p>
+        </div>
+
+        <div class="education-card">
+            <span>Currently Learning</span>
+            <h3>DevOps Training</h3>
+            <p>Zoople Technologies, Kozhikode</p>
+            <p>AWS, Docker, Kubernetes, Jenkins,
+               Terraform, Ansible and Monitoring.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section">
+
+    <h2 class="section-title">Get In Touch</h2>
+
+    <p class="contact-description">
+        I'm interested in entry-level DevOps and Cloud Engineering
+        opportunities. Feel free to contact me.
+    </p>
+
+    <div class="contact-info">
+
+        <p>
+            <strong>Email:</strong>
+            <a href="mailto:asifvv17@gmail.com">
+                asifvv17@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <strong>Phone:</strong>
+            <a href="tel:+919778164461">
+                +91 9778164461
+            </a>
+        </p>
+
+        <p>
+            <strong>Location:</strong>
+            Kozhikode, Kerala, India
+        </p>
+
+        <p>
+            <strong>GitHub:</strong>
+            <a href="https://github.com/" target="_blank">
+                GitHub Profile
+            </a>
+        </p>
+
+        <p>
+            <strong>LinkedIn:</strong>
+            <a href="https://www.linkedin.com/" target="_blank">
+                LinkedIn Profile
+            </a>
+        </p>
+
+    </div>
+
+    <a href="mailto:asifvv17@gmail.com" class="btn primary">
+        Send Me an Email
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <h3>Mohammed Asif VV</h3>
+
+    <p>Aspiring DevOps Engineer | Cloud Enthusiast</p>
+
+    <p>
+        © <span id="year"></span> Mohammed Asif VV.
+        All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>
